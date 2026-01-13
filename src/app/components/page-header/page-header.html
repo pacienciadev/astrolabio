@@ -1,0 +1,22 @@
+<div class="lg:flex lg:items-center lg:justify-between">
+  <div class="min-w-0 flex-1 mb-4">
+    <h2 class="text-2xl/7 font-bold sm:truncate sm:text-3xl sm:tracking-tight">
+      {{ title || 'Sem título' }}
+    </h2>
+  </div>
+
+  <ng-content slot="subtitle-bottom-line"></ng-content>
+
+  <div class="mt-5 flex justify-end lg:mt-0 lg:ml-4">
+    <span class="sm:ml-3">
+      <button
+        type="button"
+        class="inline-flex items-center rounded-md bg-indigo-500 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 cursor-pointer"
+      >
+        Adicionar Fundo
+
+        <app-icons icon="banknotes" class="ml-1.5" [size]="22"></app-icons>
+      </button>
+    </span>
+  </div>
+</div>

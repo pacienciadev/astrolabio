@@ -1,0 +1,55 @@
+<main class="main">
+  <div class="left-side border-b border-gray-200 p-3">
+    <p class="text-xl font-bold">Astrolabio</p>
+  </div>
+
+  <div class="content">
+    <div class="mt-1 flex flex-col sm:mt-0 sm:flex-row sm:flex-wrap sm:space-x-6">
+      <p>Caixa</p>
+    </div>
+
+    <app-page-header title="R$ 17952.00">
+      <app-percentage-of-category-pins
+        slot="subtitle-bottom-line"
+        label="Essencial"
+        icon="home"
+        [porcentage]="55"
+        [value]="17952"
+      ></app-percentage-of-category-pins>
+
+      <app-percentage-of-category-pins
+        slot="subtitle-bottom-line"
+        label="Lazer"
+        icon="sparkles"
+        [porcentage]="5"
+        [value]="17952"
+      ></app-percentage-of-category-pins>
+
+      <app-percentage-of-category-pins
+        slot="subtitle-bottom-line"
+        label="Caridade"
+        icon="heart"
+        [porcentage]="10"
+        [value]="17952"
+      ></app-percentage-of-category-pins>
+
+      <app-percentage-of-category-pins
+        slot="subtitle-bottom-line"
+        label="Objetivos C/M/L"
+        icon="chart-pie"
+        [porcentage]="20"
+        [value]="17952"
+      ></app-percentage-of-category-pins>
+
+      <app-percentage-of-category-pins
+        slot="subtitle-bottom-line"
+        label="Livre"
+        icon="banknotes"
+        [porcentage]="10"
+        [value]="17952"
+      ></app-percentage-of-category-pins>
+    </app-page-header>
+  </div>
+</main>
+
+<router-outlet />
