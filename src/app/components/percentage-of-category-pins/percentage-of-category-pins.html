@@ -1,15 +1,17 @@
-<div class="mt-2 flex justify-between items-center text-sm text-gray-400">
-  <div class="flex flex-3 gap-2">
+<div
+  class="mt-2 flex justify-between items-center text-sm text-gray-400 gap-2 lg:items-center lg:flex-col"
+>
+  <div class="flex flex-3 gap-2 lg:items-center lg:flex-col">
     <app-icons [icon]="icon" [size]="22"></app-icons>
 
     <p>{{ label || 'N/a' }}</p>
   </div>
 
-  <div class="flex flex-1">
+  <div class="flex flex-1 lg:items-center">
     <p>{{ porcentage || 'N/a' }}%</p>
   </div>
 
-  <div class="flex flex-2">
+  <div class="flex">
     <p class="font-bold">R$ {{ porcentageValue || 'N/a' }}</p>
   </div>
 </div>

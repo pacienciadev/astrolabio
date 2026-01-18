@@ -1,5 +1,11 @@
-<div class="lg:flex lg:items-center lg:justify-between">
-  <div class="min-w-0 flex-1 mb-4">
+<div class="mb-4 hidden lg:block">
+  <h2 class="text-2xl/7 font-bold sm:truncate sm:text-3xl sm:tracking-tight">
+    {{ title || 'Sem título' }}
+  </h2>
+</div>
+
+<div class="lg:flex lg:items-center lg:justify-around">
+  <div class="mb-4 lg:hidden">
     <h2 class="text-2xl/7 font-bold sm:truncate sm:text-3xl sm:tracking-tight">
       {{ title || 'Sem título' }}
     </h2>
@@ -7,16 +13,38 @@
 
   <ng-content slot="subtitle-bottom-line"></ng-content>
 
-  <div class="mt-5 flex justify-end lg:mt-0 lg:ml-4">
+  <!-- Adcionar fundos button - mobile -->
+  <div class="mt-5 flex justify-end lg:hidden">
     <span class="sm:ml-3">
-      <button
-        type="button"
-        class="inline-flex items-center rounded-md bg-indigo-500 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 cursor-pointer"
-      >
-        Adicionar Fundo
+      <button class="btn" onclick="add_founds_modal.showModal()">
+        Adicionar fundos
 
         <app-icons icon="banknotes" class="ml-1.5" [size]="22"></app-icons>
       </button>
     </span>
   </div>
 </div>
+
+<!-- Adcionar fundos button - desktop -->
+<div class="mt-24 lg:mt-8 lg:ml-4 hidden lg:flex lg:justify-end">
+  <span class="sm:ml-3">
+    <button class="btn" onclick="add_founds_modal.showModal()">
+      Adicionar fundos
+
+      <app-icons icon="banknotes" class="ml-1.5" [size]="22"></app-icons>
+    </button>
+  </span>
+</div>
+
+<dialog id="add_founds_modal" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold">Hello!</h3>
+    <p class="py-4">Press ESC key or click the button below to close</p>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
